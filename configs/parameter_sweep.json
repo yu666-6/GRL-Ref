@@ -1,0 +1,62 @@
+{
+  "tools": {
+    "bcftools": "bcftools",
+    "plink": "plink",
+    "java": "java",
+    "beagle_jar": "../external/tools/beagle.27Feb25.75f.jar"
+  },
+  "inputs": {
+    "resource_vcf": "../external/resource/filtered_phased.vcf.gz",
+    "observed_bed": "../external/markers/observed_array.bed",
+    "feature_bed": "../external/markers/pruned_features.bed",
+    "prepared_directory": "../work/prepared_array",
+    "baseline_embeddings": "../work/training_repeats/models/201/embeddings.npy",
+    "baseline_sample_names": "../work/training_repeats/models/201/sample_names.txt"
+  },
+  "protocol": {
+    "samples": 1602,
+    "observed_snps": 35662,
+    "feature_snps": 12050,
+    "feature_maf": 0.05
+  },
+  "training": {
+    "seed": 42,
+    "split_seed": 42,
+    "threads": 1,
+    "training_fraction": 0.8,
+    "learning_rate": 0.003,
+    "weight_decay": 0.0001,
+    "max_epochs": 800,
+    "validation_every": 20,
+    "early_stop_checks": 20,
+    "variance_weight": 0.001
+  },
+  "beagle": {
+    "heap_gib": 32,
+    "threads": 4,
+    "ne": 150,
+    "seed": 42
+  },
+  "evaluation": {
+    "minimum_targets": 5,
+    "minimum_sites": 1000
+  },
+  "statistics": {
+    "target_bootstrap_replicates": 2000,
+    "target_bootstrap_seed": 20261117,
+    "snp_bootstrap_replicates": 1000,
+    "snp_bootstrap_seed": 20261117,
+    "block_bp": 5000000,
+    "stratify_by_chromosome": false,
+    "shared_bootstrap_rng": true
+  },
+  "output": "../work/parameter_sweep",
+  "dataset": {
+    "targets": "../external/samples/Hybrid/targets.txt",
+    "references": "../external/samples/Hybrid/references.txt",
+    "truth_vcf": "../external/truth/Hybrid.vcf.gz",
+    "evaluation_keys": "../external/evaluation/Hybrid.tsv.gz",
+    "expected_targets": 48,
+    "expected_references": 1554
+  }
+}

@@ -1,0 +1,4 @@
+numpy==1.26.4
+scipy==1.13.1
+torch==2.2.0
+torch-geometric==2.6.1

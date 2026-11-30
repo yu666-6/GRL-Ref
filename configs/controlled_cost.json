@@ -1,0 +1,8 @@
+{
+  "output": "../work/controlled_cost",
+  "source_runs": {
+    "replicate_run": "../external/completed_runs/repeat",
+    "low_density_run": "../external/completed_runs/low_density",
+    "restricted_run": "../external/completed_runs/restricted"
+  }
+}

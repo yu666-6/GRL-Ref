@@ -1,0 +1,17 @@
+{
+  "output": "../work/exploratory_pairs",
+  "inputs": {
+    "target_scores": "../external/scores/high_density_target_scores.tsv"
+  },
+  "statistics": {
+    "target_bootstrap_replicates": 20000,
+    "target_bootstrap_seed": 42
+  },
+  "datasets": [
+    "DLW",
+    "Duroc",
+    "MS",
+    "Hybrid",
+    "Targets"
+  ]
+}

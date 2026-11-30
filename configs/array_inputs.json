@@ -1,0 +1,52 @@
+{
+  "tools": {
+    "bcftools": "bcftools",
+    "plink": "plink",
+    "java": "java",
+    "beagle_jar": "../external/tools/beagle.27Feb25.75f.jar"
+  },
+  "inputs": {
+    "resource_vcf": "../external/resource/filtered_phased.vcf.gz",
+    "observed_bed": "../external/markers/observed_array.bed",
+    "feature_bed": "../external/markers/pruned_features.bed",
+    "prepared_directory": "../work/prepared_array"
+  },
+  "protocol": {
+    "samples": 1602,
+    "observed_snps": 35662,
+    "feature_snps": 12050,
+    "feature_maf": 0.05
+  },
+  "training": {
+    "seed": 42,
+    "split_seed": 42,
+    "threads": 1,
+    "training_fraction": 0.8,
+    "learning_rate": 0.003,
+    "weight_decay": 0.0001,
+    "max_epochs": 800,
+    "validation_every": 20,
+    "early_stop_checks": 20,
+    "variance_weight": 0.001
+  },
+  "beagle": {
+    "heap_gib": 32,
+    "threads": 4,
+    "ne": 150,
+    "seed": 42
+  },
+  "evaluation": {
+    "minimum_targets": 5,
+    "minimum_sites": 1000
+  },
+  "statistics": {
+    "target_bootstrap_replicates": 10000,
+    "target_bootstrap_seed": 42,
+    "snp_bootstrap_replicates": 2000,
+    "snp_bootstrap_seed": 20261118,
+    "block_bp": 5000000,
+    "stratify_by_chromosome": true,
+    "shared_bootstrap_rng": false
+  },
+  "output": "../work/prepared_array"
+}

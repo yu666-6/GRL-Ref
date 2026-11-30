@@ -1,0 +1,43 @@
+{
+  "output": "../work/panel_composition",
+  "inputs": {
+    "sample_annotations": "../external/sample_categories.tsv"
+  },
+  "panel_directories": {
+    "DLW": {
+      "Full": "../work/main_comparison/DLW/selected_references/Full",
+      "Random-200": "../work/main_comparison/DLW/selected_references/Random-200",
+      "PCA-200": "../work/main_comparison/DLW/selected_references/PCA-200",
+      "IBS-200": "../work/main_comparison/DLW/selected_references/IBS-200",
+      "GRL-200": "../work/main_comparison/DLW/selected_references/GRL-200"
+    },
+    "Duroc": {
+      "Full": "../work/main_comparison/Duroc/selected_references/Full",
+      "Random-200": "../work/main_comparison/Duroc/selected_references/Random-200",
+      "PCA-200": "../work/main_comparison/Duroc/selected_references/PCA-200",
+      "IBS-200": "../work/main_comparison/Duroc/selected_references/IBS-200",
+      "GRL-200": "../work/main_comparison/Duroc/selected_references/GRL-200"
+    },
+    "MS": {
+      "Full": "../work/main_comparison/MS/selected_references/Full",
+      "Random-200": "../work/main_comparison/MS/selected_references/Random-200",
+      "PCA-200": "../work/main_comparison/MS/selected_references/PCA-200",
+      "IBS-200": "../work/main_comparison/MS/selected_references/IBS-200",
+      "GRL-200": "../work/main_comparison/MS/selected_references/GRL-200"
+    },
+    "Hybrid": {
+      "Full": "../work/main_comparison/Hybrid/selected_references/Full",
+      "Random-200": "../work/main_comparison/Hybrid/selected_references/Random-200",
+      "PCA-200": "../work/main_comparison/Hybrid/selected_references/PCA-200",
+      "IBS-200": "../work/main_comparison/Hybrid/selected_references/IBS-200",
+      "GRL-200": "../work/main_comparison/Hybrid/selected_references/GRL-200"
+    },
+    "Targets": {
+      "Full": "../work/main_comparison/Targets/selected_references/Full",
+      "Random-200": "../work/main_comparison/Targets/selected_references/Random-200",
+      "PCA-200": "../work/main_comparison/Targets/selected_references/PCA-200",
+      "IBS-200": "../work/main_comparison/Targets/selected_references/IBS-200",
+      "GRL-200": "../work/main_comparison/Targets/selected_references/GRL-200"
+    }
+  }
+}

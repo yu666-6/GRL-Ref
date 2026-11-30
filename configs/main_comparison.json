@@ -1,0 +1,94 @@
+{
+  "tools": {
+    "bcftools": "bcftools",
+    "plink": "plink",
+    "java": "java",
+    "beagle_jar": "../external/tools/beagle.27Feb25.75f.jar"
+  },
+  "inputs": {
+    "resource_vcf": "../external/resource/filtered_phased.vcf.gz",
+    "observed_bed": "../external/markers/observed_array.bed",
+    "feature_bed": "../external/markers/pruned_features.bed",
+    "prepared_directory": "../work/prepared_array"
+  },
+  "protocol": {
+    "samples": 1602,
+    "observed_snps": 35662,
+    "feature_snps": 12050,
+    "feature_maf": 0.05
+  },
+  "training": {
+    "seed": 42,
+    "split_seed": 42,
+    "threads": 1,
+    "training_fraction": 0.8,
+    "learning_rate": 0.003,
+    "weight_decay": 0.0001,
+    "max_epochs": 800,
+    "validation_every": 20,
+    "early_stop_checks": 20,
+    "variance_weight": 0.001
+  },
+  "beagle": {
+    "heap_gib": 32,
+    "threads": 4,
+    "ne": 150,
+    "seed": 42
+  },
+  "evaluation": {
+    "minimum_targets": 5,
+    "minimum_sites": 1000
+  },
+  "statistics": {
+    "target_bootstrap_replicates": 10000,
+    "target_bootstrap_seed": 42,
+    "snp_bootstrap_replicates": 2000,
+    "snp_bootstrap_seed": 20261118,
+    "block_bp": 5000000,
+    "stratify_by_chromosome": true,
+    "shared_bootstrap_rng": false
+  },
+  "output": "../work/main_comparison",
+  "datasets": {
+    "DLW": {
+      "targets": "../external/samples/DLW/targets.txt",
+      "references": "../external/samples/DLW/references.txt",
+      "truth_vcf": "../external/truth/DLW.vcf.gz",
+      "evaluation_keys": "../external/evaluation/DLW.tsv.gz",
+      "expected_targets": 16,
+      "expected_references": 1586
+    },
+    "Duroc": {
+      "targets": "../external/samples/Duroc/targets.txt",
+      "references": "../external/samples/Duroc/references.txt",
+      "truth_vcf": "../external/truth/Duroc.vcf.gz",
+      "evaluation_keys": "../external/evaluation/Duroc.tsv.gz",
+      "expected_targets": 59,
+      "expected_references": 1543
+    },
+    "MS": {
+      "targets": "../external/samples/MS/targets.txt",
+      "references": "../external/samples/MS/references.txt",
+      "truth_vcf": "../external/truth/MS.vcf.gz",
+      "evaluation_keys": "../external/evaluation/MS.tsv.gz",
+      "expected_targets": 27,
+      "expected_references": 1575
+    },
+    "Hybrid": {
+      "targets": "../external/samples/Hybrid/targets.txt",
+      "references": "../external/samples/Hybrid/references.txt",
+      "truth_vcf": "../external/truth/Hybrid.vcf.gz",
+      "evaluation_keys": "../external/evaluation/Hybrid.tsv.gz",
+      "expected_targets": 48,
+      "expected_references": 1554
+    },
+    "Targets": {
+      "targets": "../external/samples/Targets/targets.txt",
+      "references": "../external/samples/Targets/references.txt",
+      "truth_vcf": "../external/truth/Targets.vcf.gz",
+      "evaluation_keys": "../external/evaluation/Targets.tsv.gz",
+      "expected_targets": 40,
+      "expected_references": 1562
+    }
+  }
+}
